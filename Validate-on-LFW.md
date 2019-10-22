@@ -27,8 +27,8 @@ Alignment of the LFW dataset is done something like this:<br>
 ```
 for N in {1..4}; do \
 python src/align/align_dataset_mtcnn.py \
-~/datasets/lfw/raw \
-~/datasets/lfw/lfw_mtcnnpy_160 \
+./datasets/lfw/raw \
+./datasets/lfw/lfw_mtcnnpy_160 \
 --image_size 160 \
 --margin 32 \
 --random_order \
@@ -53,8 +53,8 @@ model-20180402-114759.meta
 The test is ran using `validate_on_lfw`:<br>
 ```
 python src/validate_on_lfw.py \
-~/datasets/lfw/lfw_mtcnnpy_160 \
-~/models/facenet/20180402-114759 \
+./datasets/lfw/lfw_mtcnnpy_160 \
+./models/facenet/20180402-114759 \
 --distance_metric 1 \
 --use_flipped_images \
 --subtract_mean \
